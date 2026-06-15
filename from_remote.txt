@@ -1,1 +1,2 @@
 This is a file Github remote repo
+ uploaded from EC2
